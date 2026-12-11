@@ -64,7 +64,7 @@ All16 R3-owned coverage rows are tied to this receipt: PLAN:L060/L062/L064/L066â
 
 R4 (`t_d2dea3b5`) must merge the final cumulative SHA, add Peripheralium-only content/data fixtures to these existing native routes, and extend exact once-only report inventories without dropping Tweakium cases. Hotspots: `gradle/minecraft-26-1.gradle.kts` (Tweakium test/run/datagen classpaths) and `gradle/gametest-reports.gradle.kts` (exact capability inventories). Broccolium sink fixes are cumulative prerequisites for R4 client/server generation.
 
-R5 owns full builds/publications/consumers/global lint; R6 owns production dedicated processes, copied saves/process restart/adversarial multiplayer and real negotiation; R7 owns full client views/optional integrations; F owns aggregate OpenWiki/skills/Obsidian reporting. Same-process disk reload is not process restart, native mock dispatch is not a real socket handshake, hook cancellation is not certification of every protection mod, and callback side effects are not claimed transactional. No blanket save/network/add-on compatibility claim or campaign completion is made here.
+R5 owns full builds/publications/consumers/global lint; R6 owns production dedicated processes, copied saves/process restart/adversarial multiplayer and real negotiation; R7 owns full client views/optional integrations; F owns aggregate skills/Obsidian reporting. Same-process disk reload is not process restart, native mock dispatch is not a real socket handshake, hook cancellation is not certification of every protection mod, and callback side effects are not claimed transactional. No blanket save/network/add-on compatibility claim or campaign completion is made here.
 
 ## Historical checkpoints (superseded by final acceptance above)
 

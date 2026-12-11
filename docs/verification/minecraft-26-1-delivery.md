@@ -4,13 +4,13 @@ Closure owner: t_b9190fc7, 2026-10-19 (Europe/Kyiv). This delivery supersedes th
 
 ## Source and companion identities
 
-Cumulative branch: `minecraft-modding-libs/t_16b4e35f-implement-and-verify-additional-minecraf`. Tested R7 `281cee3ed4958bd845e6911321f9a24eaee9eae8`, original-WIP `aef78f0`, merge `60049c0`, checkpoint `ad311e9628bff02c0d0bab118f64891fd56e9e13` and stable-wiki parent `c39df5c03c78d45080cf7b54b7e2929e9fa5c5e1` are ancestors. Exact final source and generated-wiki commit SHAs are in the delivery receipt, not predicted inside their own committed contents. Generated-wiki-only commits refer to the preceding stable source snapshot; this is intentional, not stale runtime evidence.
+Cumulative branch: `minecraft-modding-libs/t_16b4e35f-implement-and-verify-additional-minecraf`. Tested R7 `281cee3ed4958bd845e6911321f9a24eaee9eae8`, original-WIP `aef78f0`, merge `60049c0` and checkpoint `ad311e9628bff02c0d0bab118f64891fd56e9e13` are ancestors. The delivery receipt records the exact final source commit.
 
 Companion `minecraft-modding-skills`: isolated `.worktrees/t_16b4e35f`, branch `minecraft-26-1-final-guidance`, commit `b0093e25458b90868e9ddffe2bc23b87630b270b` over `734962d`; four documentation files. Actual tree and example source references are checked, including `python3 scripts/verification/test-recipe-viewer-policy.py`. No installed/profile skill changes. TemplateProject `f0c84163b06a86d83a8481e15b8968416888110d` and modding-buildenv `55b844ff7a6ef2c08244378e4e72b44bac3b4b81` remain unchanged.
 
 ## Acceptance and commands
 
-[Final ledger](minecraft-26-1-final-coverage.json) retains all 204 immutable requirement identities/text/owners: 197 inherited/local evidence dispositions and seven final-documentation dispositions, not 204 runnable test passes. [Verification](../minecraft-26-1-verification.md) indexes actual full builds, unit/native/client/datagen/production/save/network/consumer/publication receipts. [F](minecraft-26-1-F.md) preserves custody and prior audits. [Parent lifecycle](t_c54853f2-openwiki.md) records the approved managed setup and stable finish. Four controllers remain canonical 1.20.1.
+The original 204 dispositions were not runnable test counts. The [retained ledger](minecraft-26-1-final-coverage.json) excludes one retired documentation gate, leaving 197 inherited/local evidence dispositions and six final-documentation dispositions. Original checksums refer to the unabridged records. [Verification](../minecraft-26-1-verification.md) indexes actual full builds, unit/native/client/datagen/production/save/network/consumer/publication receipts. [F](minecraft-26-1-F.md) preserves custody and prior audits. Four controllers remain canonical 1.20.1.
 
 Run from this preserved worktree, without rerunning Minecraft for documentation:
 
@@ -31,4 +31,4 @@ Prior runtime acceptance is inherited from independently audited exact-candidate
 
 Sole completed Obsidian report: `/home/siredvin/vault/Knowledge/LLM-Wiki/minecraft-modding-libs-progress/minecraft-26-1-implementation.md`; link `[[Knowledge/LLM-Wiki/minecraft-modding-libs-progress/minecraft-26-1-implementation]]`. Overview/index/log are updated in place. Chrono t_878aa68c owns existing personal reading tasks; this closure only notifies readiness, preserving checkboxes/statuses and archival history. Local save is not cross-device sync.
 
-Retain unrepaired NeoForge 1.21.1 shutdown143/unchanged successful retry, two source-JAR ZIP-order limits, existing npm advisory/strict-null limitation (triage dropped, not fixed), legacy Filler appearance and unsupported cross-version wire/ABI/downgrade/authentication/arbitrary-third-party guarantees. Managed AGENTS still contains the standard scheduled-refresh assertion, but no scheduled workflow exists or is authorized; this discrepancy is documented, not silently repaired.
+Retain unrepaired NeoForge 1.21.1 shutdown143/unchanged successful retry, two source-JAR ZIP-order limits, existing npm advisory/strict-null limitation (triage dropped, not fixed), legacy Filler appearance and unsupported cross-version wire/ABI/downgrade/authentication/arbitrary-third-party guarantees.

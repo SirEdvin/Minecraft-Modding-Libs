@@ -19,7 +19,7 @@ Residual limits remain explicit: no exhaustive line/path coverage, arbitrary thi
 
 ## Historical October16 coverage baseline
 
-Task: `t_df5ead41`. Existing-version follow-up to [the migration audit](stonecutter-migration-audit.md), based on OpenWiki commit `327f845797e24a3447f4f248f334dc77ebdd35dd`. This is representative behavioral coverage, not a measured line-coverage percentage or a claim that every gameplay path is verified.
+Task: `t_df5ead41`. Existing-version follow-up to [the migration audit](stonecutter-migration-audit.md), based on commit `327f845797e24a3447f4f248f334dc77ebdd35dd`. This is representative behavioral coverage, not a measured line-coverage percentage or a claim that every gameplay path is verified.
 
 ## Inventory and risk
 

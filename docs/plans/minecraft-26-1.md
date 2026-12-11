@@ -12,7 +12,7 @@ Status: executable planning handoff, 2026-10-17 Europe/Kyiv; not a completed por
 
 ## Operating protocol and decision ownership
 
-Work in t_16b4e35f's assigned isolated worktree, never this planning worktree or a companion primary checkout. Read AGENTS.md, this plan, the brief, docs/module-test-coverage.md, docs/stonecutter-migration-audit.md, openwiki/index.md and the applicable source files. Receive the exact cumulative SHA through the parent completion metadata; run `git merge-base --is-ancestor <planning-sha> HEAD` and incorporate that commit if needed. A dependency edge does not transfer Git changes. Preserve dirty work; do not reset it.
+Work in t_16b4e35f's assigned isolated worktree, never this planning worktree or a companion primary checkout. Read AGENTS.md, this plan, the brief, docs/module-test-coverage.md, docs/stonecutter-migration-audit.md and the applicable source files. Receive the exact cumulative SHA through the parent completion metadata; run `git merge-base --is-ancestor <planning-sha> HEAD` and incorporate that commit if needed. A dependency edge does not transfer Git changes. Preserve dirty work; do not reset it.
 
 The selected shipping matrix is 1.20.1 Forge/Fabric (Java17), 1.21.1 NeoForge/Fabric (Java21), 26.1.2 NeoForge/Fabric (Java25), plus common artifacts and independent typed-peripheral-api. Keep Stonecutter0.9.8, Gradle9.5.0 and canonical1.20.1. Pins are in the brief. No silent loader/integration/save/public-contract removal, global prerelease upgrade, primary mutation, remote push or release. Routine implementation is authorized; only a material scope change needs a decision.
 
@@ -173,7 +173,7 @@ CI must launch with Java25 and provision17/21/25 toolchains, exercise old/new gr
 
 ### Required completion report and review
 
-Record exact Minecraft/dependency/toolchain pins actually resolved; cumulative SHA/branch; changed subsystems; architectural/API/storage/save decisions; every command, exit status, fresh XML identity/count/skip map; datagen diff; server ready/clean stop, client/title/world/render/multiplayer evidence; copied-save hashes/results; old-version consumer checks; publication identities/capabilities/test isolation; canonical restoration. Explicitly list disabled/deferred features (none currently authorized), failed/unperformed gates and remaining inherited risks. Update owning OpenWiki/coverage documentation only from verified implementation evidence.
+Record exact Minecraft/dependency/toolchain pins actually resolved; cumulative SHA/branch; changed subsystems; architectural/API/storage/save decisions; every command, exit status, fresh XML identity/count/skip map; datagen diff; server ready/clean stop, client/title/world/render/multiplayer evidence; copied-save hashes/results; old-version consumer checks; publication identities/capabilities/test isolation; canonical restoration. Explicitly list disabled/deferred features (none currently authorized), failed/unperformed gates and remaining inherited risks. Update coverage documentation only from verified implementation evidence.
 
 Inspect t_16b4e35f's existing task graph before lifecycle completion/review. No duplicate implementation card and no blanket approval hold. Complete only when its own acceptance is met; an early compiling port is not success. This planning task's required separate LLM-Wiki report does not substitute for an implementation report or future runtime evidence.
 
@@ -184,4 +184,4 @@ Inspect t_16b4e35f's existing task graph before lifecycle completion/review. No 
 3. Java25 launcher vs old targets, unobfuscated tooling, Stonecutter/overrides, transactions/saves/publication: brief strategies and milestones1/3/4/7.
 4. Concrete ordered file boundaries, companion isolation/local-consumer strategy, blockers: milestones1–7; proposed paths labelled.
 5. Per-node build/unit/native/datagen/server/client/copied-save/multiplayer/publication checks and restoration: milestone7.
-6. Local cumulative documentation commit, exact SHA and wiki report are delivered through t_bd56f66a completion metadata to existing dependents. No application implementation or acceptance campaign was run by planning.
+6. Local cumulative documentation commit, exact SHA and LLM-Wiki report are delivered through t_bd56f66a completion metadata to existing dependents. No application implementation or acceptance campaign was run by planning.

@@ -18,7 +18,7 @@ python3 build/verification/save-preflight.py
 git diff --check
 ```
 
-Both merges fast-forwarded; production sources remain exactly R5. Read the approved remaining plan, original brief/source ledger, OpenWiki navigation and existing module coverage; parsed all 204 ownership rows, including `PLAN:L166` and `R6:3`. Execution release recorded in the R6 card supersedes the immutable plan's old planning-only hold, but is not acceptance of legal terms.
+Both merges fast-forwarded; production sources remain exactly R5. Read the approved remaining plan, original brief/source ledger and existing module coverage; parsed all 204 ownership rows, including `PLAN:L166` and `R6:3`. Execution release recorded in the R6 card supersedes the immutable plan's old planning-only hold, but is not acceptance of legal terms.
 
 Read-only preflight independently verified:
 

@@ -6,7 +6,7 @@ Status: CARD-LOCAL NETWORK ACCEPTANCE VERIFIED (2026-10-18). Task t_72f16ae4; pa
 
 Merged planning b8fd1ddfd5134c45402040fe2c1ca5be343ac48f then exact completed R5 cumulative 4a07553673bcd51576e0857301dda867bc176a2c; both ancestry checks exit 0. Assigned worktree initially clean. No reads/copies/edits of t_16b4e35f.
 
-Read original brief, source ledger, approved remaining plan, original implementation plan, coverage matrix and OpenWiki index. The 204-row map retains network requirements in PLAN:L114, PLAN:L115, DECISION:09 and R6:4. Full requirements are recoverable despite the truncated supplied-card warning:
+Read original brief, source ledger, approved remaining plan, original implementation plan, and coverage matrix. The 204-row map retains network requirements in PLAN:L114, PLAN:L115, DECISION:09 and R6:4. Full requirements are recoverable despite the truncated supplied-card warning:
 
 - Bound consumed bytes/counts and use registry-aware menu-opening codecs; preserve public MenuBuilder/SavingFunction signatures and vanilla block-entity update packets.
 - Define buffer ownership and appropriate-thread client decode; reject malformed/truncated/oversized data without buffer leaks or server crashes.

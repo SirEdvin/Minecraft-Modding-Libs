@@ -4,7 +4,7 @@ Status: COMPLETE — card-local R4 content/resource capability. Historical incom
 
 ## Final source and compatibility
 
-Source commit: `3c3b5d4c9ac5a3dcc4130e4cc75008bd112bf826`, cumulative over immediate predecessor `ec9f18a9df1092afde543886c5d50829ce87cc05` and planner `b8fd1ddfd5134c45402040fe2c1ca5be343ac48f`. All earlier R0/R1/R2/original plan/coverage/OpenWiki ancestors verified. Exact final documentation/cumulative commit is in the task completion handoff.
+Source commit: `3c3b5d4c9ac5a3dcc4130e4cc75008bd112bf826`, cumulative over immediate predecessor `ec9f18a9df1092afde543886c5d50829ce87cc05` and planner `b8fd1ddfd5134c45402040fe2c1ca5be343ac48f`. All earlier R0/R1/R2/original plan/coverage ancestors verified. Exact final documentation/cumulative commit is in the task completion handoff.
 
 Target stays Minecraft26.1.2, NeoForge26.1.2.122, Fabric Loader0.19.5/API0.155.3+26.1.2, CC1.120.0 (`-forge` coordinate), FLK1.13.12+kotlin.2.4.0/KFF6.4.0, energy5.0.0, Stonecutter0.9.8, Gradle9.5.0, Loom1.17.11, MDG2.0.142, KGP2.4.0 and verified Temurin25.0.3+9. Worker memory limit8GiB observed before bytecode inspection; old17/21 toolchains retained. Settings, properties, catalog and four controllers are byte-identical to R3; canonical1.20.1 never switched. No release bump, disabled integration, new persistence ownership, push, primary merge, publication or service change.
 
@@ -52,7 +52,7 @@ The task evidence ZIP contains full command ledger/logs, executable collectors, 
 
 All four owning coverage rows R4:1–4 map to the source/native/data/build receipts above. Immutable204-row campaign ownership map is not rewritten into a campaign-wide pass. R5 (`t_f0a99e8c`) must merge the final cumulative SHA and owns full all-version builds/global lint, source/publication metadata, file-Maven consumers and CI. The additive target ingredient API changes invalidate earlier exact-source Broccolium artifact receipts; refreshed units and target native routes are provided here, and R5 must assemble refreshed cumulative artifacts rather than reuse old JAR hashes blindly.
 
-R6 owns production dedicated ready/stop, copied saves/process restart and multiplayer/adversarial network checks; R7 owns visual/client/optional integration combinations. Native GameTests are not production startup, copied-save migration or visual proof. F alone owns final OpenWiki/skills/Obsidian reporting. Hotspots remain gradle/minecraft-26-1.gradle.kts and gradle/gametest-reports.gradle.kts; keep the exact extended fixtures/inventory when modifying them.
+R6 owns production dedicated ready/stop, copied saves/process restart and multiplayer/adversarial network checks; R7 owns visual/client/optional integration combinations. Native GameTests are not production startup, copied-save migration or visual proof. F alone owns final skills/Obsidian reporting. Hotspots remain gradle/minecraft-26-1.gradle.kts and gradle/gametest-reports.gradle.kts; keep the exact extended fixtures/inventory when modifying them.
 
 ## Historical initial reconnaissance and phase checkpoints
 
