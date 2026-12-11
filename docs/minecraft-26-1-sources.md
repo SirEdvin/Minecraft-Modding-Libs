@@ -88,9 +88,9 @@ Exact selected tooling evidence:
 
 ## Repository evidence and planning validation
 
-Source state: instructions e3a7adb94492aedc7abda5680d3bda8b72990351 descends from coverage e69b7218f5bb077e49e76787168a596f49f26716, including OpenWiki327f845797e24a3447f4f248f334dc77ebdd35dd. Exact final cumulative planning SHA is in task completion metadata and the local LLM-Wiki report (avoids a self-referential commit hash in these committed documents).
+Source state: instructions e3a7adb94492aedc7abda5680d3bda8b72990351 descends from coverage e69b7218f5bb077e49e76787168a596f49f26716. Exact final cumulative planning SHA is in task completion metadata and the local LLM-Wiki report (avoids a self-referential commit hash in these committed documents).
 
-Authoritative code inspected: settings/root/catalog/properties/wrapper; Broccolium common/Fabric and Tweakium common/Forge scripts; all-library layout and access/Mixin paths; modern MutableNBTBlockEntity, IDataStorage/DataStorageUtil, ForgeStorageUtils, FabricInnerBasePlatform, FacingBlockTurtleModeller; PeripheraliumCore/Items; Testiarium GameTests/Fabric registration; TypeScript manifest/contracts and publication checker/CI. Focused searches covered networking, saved data/attachments, config imports, reflection, client/render paths, registry APIs and modern overrides. Wiki supplied navigation; source and accepted parent evidence supplied claims.
+Authoritative code inspected: settings/root/catalog/properties/wrapper; Broccolium common/Fabric and Tweakium common/Forge scripts; all-library layout and access/Mixin paths; modern MutableNBTBlockEntity, IDataStorage/DataStorageUtil, ForgeStorageUtils, FabricInnerBasePlatform, FacingBlockTurtleModeller; PeripheraliumCore/Items; Testiarium GameTests/Fabric registration; TypeScript manifest/contracts and publication checker/CI. Focused searches covered networking, saved data/attachments, config imports, reflection, client/render paths, registry APIs and modern overrides. Source and accepted parent evidence supplied claims.
 
 Companion HEADs verified read-only: TemplateProject f0c84163b06a86d83a8481e15b8968416888110d; modding-buildenv55b844ff7a6ef2c08244378e4e72b44bac3b4b81; minecraft-modding-skills734962deb8d23abf5363a4b6453dc7b157a98ce6. Their primary checkouts were not modified. The accepted parent coverage attachment remains separate, not regenerated.
 

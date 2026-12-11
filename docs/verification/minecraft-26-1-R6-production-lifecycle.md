@@ -6,7 +6,7 @@ Task: t_b52730bf. Status: COMPLETE for this production-lifecycle child. The hist
 
 - Assigned isolated worktree/branch: `.worktrees/t_b52730bf`, `wt/t_b52730bf`; initially clean at 27798ce.
 - Predecessor t_f0a99e8c is done. Fast-forward merged planning b8fd1ddfd5134c45402040fe2c1ca5be343ac48f, then exact cumulative R5 4a07553673bcd51576e0857301dda867bc176a2c. Both are verified ancestors. No source edits, primary merge, push or publication.
-- Read remaining plan, original migration brief, source ledger, R5 receipt and OpenWiki index. Parsed coverage JSON: 204 rows; R6:1 is the parent-owned production assembly/lifecycle requirement implemented by this child. Full native/save/network acceptance belongs to sibling cards and integrated replay to t_fa26ffb6.
+- Read remaining plan, original migration brief, source ledger and R5 receipt. Parsed coverage JSON: 204 rows; R6:1 is the parent-owned production assembly/lifecycle requirement implemented by this child. Full native/save/network acceptance belongs to sibling cards and integrated replay to t_fa26ffb6.
 - Supported production routes: 1.20.1 Fabric/Forge (Java17), 1.21.1 Fabric/NeoForge (Java21), 26.1.2 Fabric/NeoForge (Java25). Keep exact accepted dependency pins; do not substitute current latest.
 - Independently hashed the retained R5 evidence ZIP at `/home/siredvin/projects/Minecraft-Modding-Libs/.worktrees/t_f0a99e8c/build/verification/t_f0a99e8c-R5-evidence.zip`: SHA256 d8da14a41279d99cf95227f8b3012585989009144d7fd94ab0aff39bd501f4dc. It opens successfully and contains `evidence/artifacts-final.json`, `evidence/final-receipt.json`, `evidence/consumer-results.json` and the scratch file-Maven input. Full individual artifact extraction/hash verification remains pending.
 

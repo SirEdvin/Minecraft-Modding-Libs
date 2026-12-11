@@ -1,6 +1,6 @@
 # Additive Minecraft 26.1 migration brief
 
-Status: original planning complete, 2026-10-17 (Europe/Kyiv), task t_bd56f66a; implementation R0–R7 verified, final local closure reconciled by t_b9190fc7 after t_c54853f2 on 2026-10-19. Read the [implementation verification](minecraft-26-1-verification.md) for current results/limits and [cumulative local delivery](verification/minecraft-26-1-delivery.md) for final acceptance, artifacts and source-snapshot semantics. Original planning questions, availability snapshots and risks below remain historical provenance, not current failed gates. Archived implementation/triage cards remain archived; no remote publication is implied.
+Status: original planning complete, 2026-10-17 (Europe/Kyiv), task t_bd56f66a; implementation R0–R7 verified, final local closure reconciled by t_b9190fc7 on 2026-10-19. Read the [implementation verification](minecraft-26-1-verification.md) for current results/limits and [cumulative local delivery](verification/minecraft-26-1-delivery.md) for final acceptance, artifacts and custody boundaries. Original planning questions, availability snapshots and risks below remain historical provenance, not current failed gates. Archived implementation/triage cards remain archived; no remote publication is implied.
 
 ## Implemented decision amendments (2026-10-19)
 
@@ -14,7 +14,7 @@ Target template definitions require registry-aware ItemStack resolution; runtime
 
 Retain 1.20.1 Forge/Fabric and 1.21.1 NeoForge/Fabric, Java 17/21 targets and canonical 1.20.1 sources. Add exactly Minecraft 26.1.2 on Fabric and NeoForge. This patch has both loader artifacts of CC:Tweaked 1.120.0; selecting the newer 26.3/26.4 family from global metadata would violate scope. No remote publication, gameplay redesign, integration removal or old-node ABI change is authorized.
 
-Coverage commit e69b7218f5bb077e49e76787168a596f49f26716 is a verified ancestor of this worktree, including OpenWiki 327f845797e24a3447f4f248f334dc77ebdd35dd. The accepted [coverage matrix](module-test-coverage.md) is inherited evidence, not tests rerun by this planning card. Prior interrupted planning builds prove neither compatibility nor incompatibility.
+Coverage commit e69b7218f5bb077e49e76787168a596f49f26716 is a verified ancestor of this worktree. The accepted [coverage matrix](module-test-coverage.md) is inherited evidence, not tests rerun by this planning card. Prior interrupted planning builds prove neither compatibility nor incompatibility.
 
 The authoritative graph is settings.gradle.kts: four Stonecutter roots (broccolium, tweakium, peripheralium, testiarium), each with common/fabric/forge branches, plus the independent typed-peripheral-api project. Each library owns its controller. Full-file version overrides are authored under versions/<version>/src, not build/stonecutter.
 
@@ -41,7 +41,7 @@ On 2026-10-17 (Europe/Kyiv), the user approved the target-only `IObservingBlockE
 
 ## Feature inventory and ownership
 
-Paths in this table are existing repository paths; `modules/...` means below that library's `src/main/kotlin/site/siredvin/<library>/`. Apply the matching 1.21.1 full-file override when one exists. The [coverage matrix](module-test-coverage.md) gives concrete test families and remaining gaps; OpenWiki is navigation, not independent runtime evidence.
+Paths in this table are existing repository paths; `modules/...` means below that library's `src/main/kotlin/site/siredvin/<library>/`. Apply the matching 1.21.1 full-file override when one exists. The [coverage matrix](module-test-coverage.md) gives concrete test families and remaining gaps.
 
 | Owner | Features / extension surfaces | Port boundary and safety checks |
 | --- | --- | --- |

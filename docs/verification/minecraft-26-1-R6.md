@@ -6,9 +6,9 @@ Sections through “Resume sequence after input” preserve the initial incomple
 
 ## Verified baseline and provenance
 
-In the assigned isolated worktree, merged planner `b8fd1ddfd5134c45402040fe2c1ca5be343ac48f`, then immediate predecessor cumulative `4a07553673bcd51576e0857301dda867bc176a2c`; both fast-forward merges exited 0. Verified both ancestry relationships and the R5 receipt's earlier R0–R4/original-plan/coverage/OpenWiki ancestors with `git merge-base --is-ancestor` (all exit 0). Initial and post-merge tracked trees were clean. No source change, version switch, push, remote publication or primary merge was performed.
+In the assigned isolated worktree, merged planner `b8fd1ddfd5134c45402040fe2c1ca5be343ac48f`, then immediate predecessor cumulative `4a07553673bcd51576e0857301dda867bc176a2c`; both fast-forward merges exited 0. Verified both ancestry relationships and the R5 receipt's earlier R0–R4/original-plan/coverage ancestors with `git merge-base --is-ancestor` (all exit 0). Initial and post-merge tracked trees were clean. No source change, version switch, push, remote publication or primary merge was performed.
 
-Read the remaining plan, original migration brief, source ledger, 204-row coverage map, OpenWiki index and R5 verification receipt. The card's superseding execution authorization governs historical planning holds. Retain all six loader/version pairs, exact 26.1.2 pins, canonical 1.20.1, runtime ItemStacks, existing persistence ownership and local-only publication boundaries.
+Read the remaining plan, original migration brief, source ledger, 204-row coverage map and R5 verification receipt. The card's superseding execution authorization governs historical planning holds. Retain all six loader/version pairs, exact 26.1.2 pins, canonical 1.20.1, runtime ItemStacks, existing persistence ownership and local-only publication boundaries.
 
 R5 evidence archive:
 
@@ -43,7 +43,7 @@ No R6 Gradle command, GameTest, production server, client, save upgrade, network
 3. Execute the complete discovered native/CCT/observer matrix with wrapper, `--no-daemon`, deadlines and fresh exact report guards, including target Forge storage and zero storage skips. Preserve required negative identities.
 4. Create representative old worlds, clean-stop and hash untouched backups; migrate scratch copies per loader, verify/save/stop/restart/recheck including staged legacy content where represented. Never promise downgrade or cross-loader conversion.
 5. Add owning adversarial menu/action fixtures, execute behavioral red before any root-cause fix, then green/affected old checks. Exercise simultaneous interactions using two actual clients on each target loader. Native mock players, fabricated protocol messages and unit codec cases are not acceptance substitutes. Client provisioning is still to be established, not asserted impossible by this checkpoint.
-6. Refresh affected R5 artifacts/consumers after any production change; restore canonical sources, preserve receipts and complete only when all card-local gates pass. R7 retains title/world/render/optional integrations; F retains final campaign/wiki/Obsidian reporting.
+6. Refresh affected R5 artifacts/consumers after any production change; restore canonical sources, preserve receipts and complete only when all card-local gates pass. R7 retains title/world/render/optional integrations; F retains final campaign/Obsidian reporting.
 
 Hotspots carried forward (unchanged here): `gradle/minecraft-26-1.gradle.kts` and `gradle/gametest-reports.gradle.kts`.
 

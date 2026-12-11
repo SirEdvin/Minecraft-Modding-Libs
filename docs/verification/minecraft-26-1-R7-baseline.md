@@ -18,7 +18,7 @@ Runtime source baseline: `550443be641ca4854a4724e22d4ce9622aae68b4`. This includ
 
 Read the full 204-row map, original brief/source ledger/plan, remaining plan, graph and R0/R5/R6/R7 reports. Parsed row IDs are unique and every row has one owner; 14 rows are R7-owned. Historical graph `execution_authorized:false`, obsolete held statuses and historical REI constraints are provenance, not current dispatch instructions. The live original R7 parents planner/R6 are done with no unsatisfied predecessor dependencies. This baseline card's external runtime decisions are explicitly reportable outputs, not reasons to claim runtime success or reopen execution approval.
 
-No model/provider overrides or profile changes; Albina performs implementation directly. No push, primary merge, releases, public Maven, service restart or companion edits. F owns campaign/OpenWiki/skill/Obsidian completion, Chrono personal reading tasks. No protected F files were read, copied or changed here.
+No model/provider overrides or profile changes; Albina performs implementation directly. No push, primary merge, releases, public Maven, service restart or companion edits. F owns campaign/skill/Obsidian completion, Chrono personal reading tasks. No protected F files were read, copied or changed here.
 
 ## Exact six-node matrix
 
@@ -62,7 +62,7 @@ EMI is local development runtime only: Fabric modLocalRuntime; NeoForge non-cons
 | R7:3; PLAN:L159,L161,L162,L164 | Six client harness routes, including target routes as combined baseline; four old graphical joins/EMI plugin reload/actual overlay and real Lua/client behavior correlated with unchanged TypeScript contracts; scope limited receipts honestly | t_85706b6f; target route replay coordinated with target owner |
 | R7:4; CARD:L019-L023 / A1-A5; FINAL:SOURCE | Owning behavioral red/green before fixes, affected old/target/datagen/native/server/consumer/publication replay, fixture exclusion and exact cumulative artifacts/source/commands; common-side production server startup after client changes | t_49598f9c integrates both lanes; t_14e20aca aggregate |
 | PLAN:L114,L115; DECISION:09; R6:4 | Retain exact R6 network binding below; identify and replay affected actual two-client cases, never substitute mock/UI-only proof | Existing R6 receipt, affected replay by R7 integration |
-| CARD:L024-L025 / A6-A7; FINAL:* | Final campaign source/receipt audit, OpenWiki lifecycle, skill guidance, sole Obsidian report; preserve existing Chrono | F t_16b4e35f, not these workers |
+| CARD:L024-L025 / A6-A7; FINAL:* | Final campaign source/receipt audit, skill guidance, sole Obsidian report; preserve existing Chrono | F t_16b4e35f, not these workers |
 
 All 14 R7-owned rows are exported unchanged in `r7-coverage-rows.json`; the table splits execution providers without altering the immutable ownership map. Direct R7 rows remain owned by t_14e20aca. Acceptance aggregate A1-A7 corresponds to original CARD:L019-L025; no partial child closes the campaign.
 

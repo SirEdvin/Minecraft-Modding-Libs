@@ -1,10 +1,10 @@
 # Minecraft 26.1.2 implementation and verification
 
-Status: COMPLETE local acceptance and documentation reconciliation, 2026-10-19 (Europe/Kyiv), closure owner `t_b9190fc7` after stable-OpenWiki parent `t_c54853f2`. R0–R7 runtime acceptance is inherited exact-candidate evidence; final source/artifact/documentation checks are fresh. See the [cumulative local delivery](verification/minecraft-26-1-delivery.md) for exact receipt locations, custody boundaries and residual limits. Archived `t_16b4e35f`/`t_470a1973` remain archived. Local-only: no hosted CI, push, primary merge, release or public Maven publication.
+Status: COMPLETE local acceptance and documentation reconciliation, 2026-10-19 (Europe/Kyiv), closure owner `t_b9190fc7`. R0–R7 runtime acceptance is inherited exact-candidate evidence; final source/artifact/documentation checks are fresh. See the [cumulative local delivery](verification/minecraft-26-1-delivery.md) for exact receipt locations, custody boundaries and residual limits. Archived `t_16b4e35f`/`t_470a1973` remain archived. Local-only: no hosted CI, push, primary merge, release or public Maven publication.
 
 ## Final cumulative implementation
 
-Integrated exact completed R7 `281cee3ed4958bd845e6911321f9a24eaee9eae8` as local merge `60049c0`. All 41 original authored dirty paths match R0's immutable `d46bab9` byte-for-byte and are preserved in original-owner checkpoint `aef78f0`; 16 runtime files were excluded and preserved. The merged tracked tree equals R7 exactly. Original audit, OpenWiki, coverage, plan, execution planner and every subsystem/lane head are ancestors. See [final reconciliation](verification/minecraft-26-1-F.md), [R0 custody](verification/minecraft-26-1-R0.md), [R7 final integration](verification/minecraft-26-1-R7-final-integration.md) and [R7 root](verification/minecraft-26-1-R7.md).
+Integrated exact completed R7 `281cee3ed4958bd845e6911321f9a24eaee9eae8` as local merge `60049c0`. All 41 original authored dirty paths match R0's immutable `d46bab9` byte-for-byte and are preserved in original-owner checkpoint `aef78f0`; 16 runtime files were excluded and preserved. The merged tracked tree equals R7 exactly. Original audit, coverage, plan, execution planner and every subsystem/lane head are ancestors. See [final reconciliation](verification/minecraft-26-1-F.md), [R0 custody](verification/minecraft-26-1-R0.md), [R7 final integration](verification/minecraft-26-1-R7-final-integration.md) and [R7 root](verification/minecraft-26-1-R7.md).
 
 Shipping source matrix: common/Fabric/Forge 1.20.1 (JVM17), common/Fabric/NeoForge 1.21.1 (JVM21), common/Fabric/NeoForge **26.1.2** (JVM25), for Broccolium, Tweakium, Peripheralium and Testiarium. The historical `forge` project/artifact suffix remains for NeoForge. TypeScript stays independent. Canonical/VCS version remains 1.20.1; library versions remain 2.0.0 and public group `site.siredvin`.
 
@@ -45,7 +45,7 @@ Retain the actual old NeoForge1.21.1 shutdown143 followed by unchanged successfu
 
 ## Inheritance and scope
 
-The assigned branch `minecraft-modding-libs/t_16b4e35f-implement-and-verify-additional-minecraf` merged planning commit `9d282ebae09126bb9da1342f58ae4213de429836` as `d42dfcfb109b7fdd250734d9de188da6a0735973`. Verified coverage `e69b7218f5bb077e49e76787168a596f49f26716` and OpenWiki `327f845797e24a3447f4f248f334dc77ebdd35dd` are ancestors of the plan. The branch also retains worker-instruction correction `27798ce`.
+The assigned branch `minecraft-modding-libs/t_16b4e35f-implement-and-verify-additional-minecraf` merged planning commit `9d282ebae09126bb9da1342f58ae4213de429836` as `d42dfcfb109b7fdd250734d9de188da6a0735973`. Verified coverage `e69b7218f5bb077e49e76787168a596f49f26716` is an ancestor of the plan. The branch also retains worker-instruction correction `27798ce`.
 
 Target and acceptance remain those in [the brief](minecraft-26-1-migration-brief.md) and [seven-milestone plan](plans/minecraft-26-1.md). No loader, integration, persistence guarantee or required acceptance gate is silently removed. No remote push/publication is authorized.
 
@@ -92,7 +92,7 @@ Resume: finish milestone 1's minimal target/old consumer and full classpath-isol
 
 ## Unperformed acceptance
 
-Full target/legacy acceptance builds/tests, datagen, clients/servers, copied-save and multiplayer checks, full extension consumers, publication isolation, source-grounded OpenWiki updates and final local LLM-Wiki completion report remain unperformed. The bounded old common tests and minimal consumers above are not a fresh full implementation pass. Canonical controllers and old authored gameplay sources remain unchanged.
+Full target/legacy acceptance builds/tests, datagen, clients/servers, copied-save and multiplayer checks, full extension consumers, publication isolation and final local LLM-Wiki completion report remain unperformed. The bounded old common tests and minimal consumers above are not a fresh full implementation pass. Canonical controllers and old authored gameplay sources remain unchanged.
 
 ## Resume checkpoint 3 — partial base port, NOT support acceptance
 
@@ -108,13 +108,13 @@ Exact next action: re-run the bounded configuration/resource/compile command and
 
 ## Run 14 work-in-progress checkpoint — 2026-10-17 Europe/Kyiv
 
-Resumed clean `d30cc19`; reverified planning, coverage and OpenWiki ancestry. The previous checkpoint's resource/configuration failure is superseded by `broccolium-target-checkpoint3-retry.log`: both target loader resource tasks executed successfully, Kotlin failed on the next source API group. No target whole-library pass.
+Resumed clean `d30cc19`; reverified planning and coverage ancestry. The previous checkpoint's resource/configuration failure is superseded by `broccolium-target-checkpoint3-retry.log`: both target loader resource tasks executed successfully, Kotlin failed on the next source API group. No target whole-library pass.
 
 Authored target tooltip overrides retain the modern description/hidden-hook behavior, use native TooltipDisplay/Consumer and Window input, and retain component-backed book reading and adjective key formats. First bounded `:broccolium:26.1.2:compileKotlin --no-daemon` (240s deadline) exited 1 on unported data APIs, not these earlier base APIs (`broccolium-common-port-4.log`). Target data facade/tag/loot overrides retain modern registry-entry ownership and resource-key loot IDs; missing loot tables fail explicitly. Second invocation exited 1 on the next model-helper group (`broccolium-common-port-5.log`). These are compiler progress, not behavioral verification.
 
 Target model helpers/provider are now being adapted to native dispatch variants and client item-definition codecs. Native collector/codec bytecode was inspected; no reflection or generated compatibility rewrite was introduced. Common official access rules have been authored and wired to Loom, but full loader merge/NeoForge transformer parity remains outstanding. Model serialization, item-copy direction, rotations, deterministic datagen and dedicated-server client isolation require focused tests before acceptance. Relevant bytecode evidence: `target-tooltip-book-api.txt`, `target-data-api.txt`, `target-recipe-api.txt`, `target-model-{recipes,private,codecs,collector-bytecode}.txt`, `target-recipe-info.txt`.
 
-Next: validate access-rule application/common compile; port modern recipe builders and platform/storage APIs from actual native signatures; add focused model/book/codec tests and then native persistence/removal coverage. All seven-milestone acceptance and final wiki/report gates remain in force. No remote actions or companion changes.
+Next: validate access-rule application/common compile; port modern recipe builders and platform/storage APIs from actual native signatures; add focused model/book/codec tests and then native persistence/removal coverage. All seven-milestone acceptance and final report gates remain in force. No remote actions or companion changes.
 
 ### Run 14 verified stopping point (still INCOMPLETE)
 
@@ -130,7 +130,7 @@ Canonical authored/controller snapshot rechecked with sha256sum: all entries unc
 
 ## Run 16 resume — common fixture verified, support still INCOMPLETE
 
-Preserved the untracked target `WithMinecraft.java` from interrupted run 15. It bootstraps vanilla, builds `VanillaRegistries.createLookup()`, and applies `BuiltInRegistries.DATA_COMPONENT_INITIALIZERS` against that registry context before constructing item stacks. This is test-only initialization, not a production workaround or loader bootstrap substitute. Parent/coverage/OpenWiki ancestry was reverified from live HEAD `e65055c`.
+Preserved the untracked target `WithMinecraft.java` from interrupted run 15. It bootstraps vanilla, builds `VanillaRegistries.createLookup()`, and applies `BuiltInRegistries.DATA_COMPONENT_INITIALIZERS` against that registry context before constructing item stacks. This is test-only initialization, not a production workaround or loader bootstrap substitute. Parent/coverage ancestry was reverified from live HEAD `e65055c`.
 
 Fresh `timeout --foreground 240s ./gradlew :broccolium:26.1.2:cleanTest :broccolium:26.1.2:test --no-daemon` on Java25 exited 0: 12 versioned XML reports, 182 executed cases, zero failures/errors/skips; declared counts match testcase elements. Evidence: `$TMPDIR/t_16b4e35f-validation/run16-common.log` and exact `projects/broccolium/versions/26.1.2/build/test-results/test/TEST-*.xml`. This supersedes the 128-failure initialization gate, not any unperformed runtime acceptance.
 
@@ -166,7 +166,7 @@ Enabled ModDevGradle's supported NeoForge unit-test bootstrap, including private
 
 `JAVA_HOME=... timeout --foreground 240s ./gradlew :broccolium:forge:26.1.2:cleanTest :broccolium:forge:26.1.2:test --no-daemon --console=plain` exited 0 (`run18-neo-test-4.log`): seven fresh exact versioned XML reports, 134 cases, zero failures/errors/skips, declared counts reconciled (`run18-neo-test-4-results.json`). Includes all inherited target slotted/fluid/energy suites and six focused cases: mixed-variant extraction conservation, energy overflow/simulation, fluid bound/remainder, nested ItemAccess exchange rollback, real bucket fluid capability replacing/rolling back/committing the origin slot, and rejection of unsupported reverse backing before mutation. Native loading observed 1,515 recipes and 1,617 advancements. This is not dedicated-server readiness, copied-world upgrade, native entity-inventory, observer/removal dispatch, or integration/client acceptance.
 
-Canonical source/controller hashes still match (`run18-neo-canonical-hashes.txt`); whitespace check passes. Further required work: audit complete AW/AT parity and modern override parity (including LimitedInventory openness), finish common model/book/persistence/native removal/horse regressions; port Tweakium/Peripheralium/Testiarium and their metadata/fixtures; define production run mod models separately from unit fixture sources; execute all remaining seven-milestone gates and final OpenWiki/LLM-Wiki reports. Target publication remains disabled. No companion edits, push, public Maven publication or release.
+Canonical source/controller hashes still match (`run18-neo-canonical-hashes.txt`); whitespace check passes. Further required work: audit complete AW/AT parity and modern override parity (including LimitedInventory openness), finish common model/book/persistence/native removal/horse regressions; port Tweakium/Peripheralium/Testiarium and their metadata/fixtures; define production run mod models separately from unit fixture sources; execute all remaining seven-milestone gates and the final LLM-Wiki report. Target publication remains disabled. No companion edits, push, public Maven publication or release.
 
 ### Run 18 final verified Broccolium checkpoint
 

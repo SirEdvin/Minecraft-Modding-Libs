@@ -23,7 +23,7 @@ Keep loader-neutral code and APIs in the common library source tree; loader APIs
 - `projects/typed-peripheral-api`: TypeScript sources, package manifest and Gradle bridge.
 - `gradle/libs.versions.toml`: dependency and plugin versions.
 - `gradle.properties`: library versions/default properties; `build.gradle.kts` and loader scripts select Java 17/21 per Minecraft node. Start Gradle itself on Java 25 (`JAVA_HOME`); Loom 1.18 rejects older launchers.
-- [Migration audit](docs/stonecutter-migration-audit.md): build/publication contracts. If present in the assigned checkout, start repository wiki navigation at `openwiki/index.md` and coverage evidence at `docs/module-test-coverage.md`.
+- [Migration audit](docs/stonecutter-migration-audit.md): build/publication contracts. If present in the assigned checkout, see `docs/module-test-coverage.md` for coverage evidence.
 
 Shared modules use access wideners. Forge modules use access transformers and may use mixins; Fabric modules may use mixins. Update the relevant loader configuration and metadata when changing either integration boundary.
 
@@ -63,27 +63,10 @@ timeout --foreground 180s xvfb-run --auto-servernum ./gradlew :testiarium:fabric
 ## Task scope and resumable worker execution
 
 - Start from the assigned card, parent handoff, latest checkpoint and live Git status. Verify parent commit ancestry; a dependency edge does not transfer Git changes. Preserve dirty work and stay in the assigned worktree.
-- Search for paths/symbols before reading them; after a missing path, discover the real location rather than guessing another layout. Wiki pages are navigation, not a substitute for source evidence.
+- Search for paths/symbols before reading them; after a missing path, discover the real location rather than guessing another layout. Use documentation for navigation, not as a substitute for source evidence.
 - Planning-only cards produce the requested brief, matrix and executable checklist, not implementation. Define future build/runtime gates; do not rerun an accepted baseline merely because a generic skill says to build after documentation edits. Run a narrow probe only to answer a named unresolved planning question.
 - Save an explicitly incomplete draft after the first bounded research pass. After each coherent phase, update it and add a task comment with evidence paths, decisions, unresolved questions and the exact next action; heartbeats alone are not recovery checkpoints. Resume these artifacts instead of restarting research.
 - Research to resolve specific decisions. Retain source URLs/revisions and cache provenance, then synthesize; refresh missing, changed or time-sensitive evidence, not every previously read document. Unverified compatibility remains a named risk, never an invented pass.
 - Use available, authorized tools. An unavailable fetch backend differs from a denied operation: use an allowed alternative for the former, but never replay an explicit denial through another tool or change approval/runtime settings to evade it.
 - Match verification to the card's phase: documentation links, source citations and whitespace for plans; real builds/tests/runtime acceptance for implementation. Preserve all explicit acceptance and report requirements, including local-only publication boundaries.
 - While still able to act, finish with the lifecycle tool matching reality: complete only verified card-local work, request review for a verified review handoff, or block for an actionable external requirement. Save a checkpoint before yielding with unfinished work; never label an interruption or budget exhaustion as test success or invent a blocker to end a run.
-
-<!-- OPENWIKI:START -->
-
-## OpenWiki
-
-This repository has a generated `openwiki/` evidence index. It is optional just-in-time context, not required startup reading.
-
-- Do not enumerate, preload, or search wikis at task start. Use retrieval when the user asks for it, when unfamiliar architecture or dependency behavior materially affects the task, or when source inspection leaves an important uncertainty. Stop once the question is grounded.
-- When those conditions apply and OpenWiki retrieval tools are available, use `openwiki_search` for just-in-time context and `openwiki_read` for the relevant complete sections. If search returns `workspace_required`, ask which listed workspace to use and retry with its ID.
-- Use `openwiki_list_workspaces` or `openwiki_list_wikis` when workspace membership itself needs to be discovered.
-- If the retrieval tools are unavailable, read `openwiki/quickstart.md` and follow its links to the relevant pages.
-- Treat source code and tests as authoritative. A brief's unknowns and review items are verification gaps, not automatic requirements.
-- Prefer the narrowest quiet validation that proves the changed behavior. Preserve complete failure output.
-
-The scheduled OpenWiki GitHub Actions workflow refreshes the repository wiki. Do not hand-edit generated OpenWiki pages unless explicitly asked; prefer updating source code/docs and letting OpenWiki regenerate.
-
-<!-- OPENWIKI:END -->
