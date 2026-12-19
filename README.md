@@ -20,7 +20,7 @@ paths and Maven artifact names also cover NeoForge on 1.21.1.
 ./gradlew cleanTest build generatePomFileForMavenPublication generateMetadataFileForMavenPublication --no-daemon
 python3 scripts/check-publications.py
 ./gradlew 'Set active project to 1.21.1' --no-daemon
-./gradlew build generatePomFileForMavenPublication generateMetadataFileForMavenPublication --no-daemon
+./gradlew cleanTest build generatePomFileForMavenPublication generateMetadataFileForMavenPublication --no-daemon
 python3 scripts/check-publications.py
 ./gradlew 'Set active project to 1.20.1' --no-daemon
 ```
@@ -38,7 +38,6 @@ failures/errors; Minecraft startup can fail while the process still exits zero.
 
 Gradle must be started on Java 25: CC:Tweaked 1.121.0's Fabric artifacts need Loom
 1.18, which needs Gradle 9.7+ and a Java 25 launcher. Minecraft still compiles on
-the Java 17/21 toolchains. Stonecutter is pinned to stable 0.9.8; 0.10 is not
-adopted because it needs a separate preprocessing/API migration. See
+the Java 17/21 toolchains. Stonecutter 0.10.1 uses the same Java 25 launcher. See
 [the migration audit](docs/stonecutter-migration-audit.md) for gameplay/API
 differences, inherited bugs, fixes, and verification scope.

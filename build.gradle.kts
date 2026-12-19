@@ -75,15 +75,6 @@ subprojects {
                 allJava.exclude(overridden)
                 allSource.exclude(overridden)
             }
-            val mainResources = extensions.getByType<SourceSetContainer>().named("main").get().resources
-            gradle.projectsEvaluated {
-                // Generated JSON has no version comments. Stonecutter redirects the
-                // extra generated root for inactive nodes without generating it;
-                // select the authored resource roots explicitly instead.
-                val ordinaryRoots = mainResources.srcDirs.filterNot { it.parentFile.name == "generated" }
-                val generatedRoots = listOf(localSources.resolve("generated/resources"), sharedSources.resolve("generated/resources").toFile())
-                mainResources.setSrcDirs(ordinaryRoots + generatedRoots)
-            }
         }
         pluginManager.withPlugin("org.jetbrains.kotlin.jvm") {
             tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
